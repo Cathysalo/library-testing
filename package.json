@@ -6,7 +6,7 @@
   "private": true,
   "scripts": {
     "test": "mocha",
-    "coverage": "c8 --reporter=text --reporter=lcov mocha"
+    "coverage": "c8 --all --include=src/validation/stringValidationUtils.js --include=src/strings/caseUtils.js --include=src/strings/trimUtils.js --include=src/strings/splitUtils.js --include=src/logic/comparisonUtils.js --include=src/dates/addDateUtils.js --include=src/dates/compareDateUtils.js --include=src/validation/numberValidationUtils.js --reporter=text --reporter=lcov mocha"
   },
   "repository": {
     "type": "git",
