@@ -78,7 +78,7 @@ The latest run, on 7 December 2026, completed with **44 passing tests, 6 pending
 
 ## Coverage
 
-The latest Coveralls report showed:
+The latest Coverage report showed:
 
 | Measure | Result |
 |---|---:|
