@@ -73,7 +73,8 @@ GitHub Actions runs the workflow when changes are pushed to the `main` branch. T
 
 ## Latest Test Results
 
-The latest run, on 7 December 2026, completed with **44 passing tests, 6 pending tests and no failing tests**. The pending tests concern unresolved behaviours and should not be treated as passing.
+The latest run, on 7 December 2026, completed with **44 passing tests, 6 pending tests and no failing tests**. The pending tests concern unresolved behaviours and should not be treated as passing. Although GitHub Actions shows a passing status, this means the workflow completed without an executed test failing. The six pending tests were skipped and remain unverified. Four concern `isBefore()`, which Silka uses for its cancellation deadline. Also, `contains()` was not tested, so phrase detection within spoken sentences is not covered. The passing status does not demonstrate that Silka’s full emergency flow is reliable.
+
 
 ## Coverage
 
