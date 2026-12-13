@@ -4,7 +4,13 @@
  * @returns {string[]} Array of words.
  */
 export function splitWords(str) {
-  return str.trim().split(/\s+/);
+  const trimmed = str.trim();
+
+  if (trimmed === "") {
+    return [];
+  }
+
+  return trimmed.split(/\s+/);
 }
 
 /**
